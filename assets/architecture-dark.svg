@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-label="Multi-layer agent architecture: Planner/ReAct, MCP Tools, Bounded Memory flowing into Bubblewrap Sandbox, Deterministic Gates, and SHA-256 Audit Seal">
+  <defs>
+    <pattern id="archGridD" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#f2efea" stroke-opacity="0.028" stroke-width="1"/>
+    </pattern>
+    <style>
+      .busTop { stroke-dasharray: 16 84; animation: runBus 5.4s linear infinite; }
+      .busMid { stroke-dasharray: 18 82; animation: runBus 5.4s linear 1.3s infinite; }
+      .busBot { stroke-dasharray: 16 84; animation: runBus 5.4s linear 2.2s infinite; }
+      .box1 { animation: hiBox 5.4s ease-in-out 0.0s infinite; }
+      .box2 { animation: hiBox 5.4s ease-in-out 0.9s infinite; }
+      .box3 { animation: hiBox 5.4s ease-in-out 1.8s infinite; }
+      .box4 { animation: hiBox 5.4s ease-in-out 2.6s infinite; }
+      .box5 { animation: hiBox 5.4s ease-in-out 3.5s infinite; }
+      .box6 { animation: hiSeal 5.4s ease-in-out 4.3s infinite; }
+      @keyframes runBus {
+        from { stroke-dashoffset: 100; }
+        to   { stroke-dashoffset: 0; }
+      }
+      @keyframes hiBox {
+        0%, 100% { stroke: #f2efea; stroke-opacity: 0.14; }
+        16%, 26% { stroke: #d39a6a; stroke-opacity: 0.85; }
+      }
+      @keyframes hiSeal {
+        0%, 100% { stroke: #d39a6a; stroke-opacity: 0.35; }
+        16%, 30% { stroke: #e7b58a; stroke-opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .busTop, .busMid, .busBot, .box1, .box2, .box3, .box4, .box5, .box6 { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="246.5" rx="18" fill="#0a0a0d" stroke="#f2efea" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="246" rx="18" fill="url(#archGridD)"/>
+
+  <!-- Header label -->
+  <text x="36" y="34" fill="#9a948c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="2">SYSTEM ARCHITECTURE · MULTI-LAYER AGENT RUNTIME</text>
+  <text x="1164" y="34" text-anchor="end" fill="#d39a6a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.4">CONTROL → PROOF</text>
+
+  <!-- Layer tags -->
+  <text x="36" y="88"  fill="#9a948c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.6">L1 · AGENT</text>
+  <text x="36" y="186" fill="#d39a6a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.6">L2 · PROOF</text>
+
+  <!-- Static bus paths -->
+  <g fill="none" stroke="#f2efea" stroke-opacity="0.13" stroke-width="1.5">
+    <path d="M350,84 H448"/>
+    <path d="M708,84 H806"/>
+    <path d="M936,114 V134 H220 V152"/>
+    <path d="M350,182 H448"/>
+    <path d="M708,182 H806"/>
+  </g>
+
+  <!-- Animated copper signal buses -->
+  <g fill="none" stroke="#e7b58a" stroke-width="2" stroke-linecap="round">
+    <path d="M350,84 H448 M708,84 H806" pathLength="100" class="busTop"/>
+    <path d="M936,114 V134 H220 V152" pathLength="100" class="busMid"/>
+    <path d="M350,182 H448 M708,182 H806" pathLength="100" class="busBot"/>
+  </g>
+
+  <!-- Layer 1 Nodes -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Node 1 -->
+    <rect x="148" y="54" width="202" height="60" rx="12" fill="#121216" stroke-width="1.4" class="box1"/>
+    <text x="166" y="79" fill="#f2efea" font-size="14" font-weight="600">Planner / ReAct</text>
+    <text x="166" y="99" fill="#9a948c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">LangGraph · TAOR loop</text>
+
+    <!-- Node 2 -->
+    <rect x="448" y="54" width="260" height="60" rx="12" fill="#121216" stroke-width="1.4" class="box2"/>
+    <text x="466" y="79" fill="#f2efea" font-size="14" font-weight="600">MCP Tools &amp; SDKs</text>
+    <text x="466" y="99" fill="#9a948c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">OpenAI · Anthropic · Pydantic</text>
+
+    <!-- Node 3 -->
+    <rect x="806" y="54" width="260" height="60" rx="12" fill="#121216" stroke-width="1.4" class="box3"/>
+    <text x="824" y="79" fill="#f2efea" font-size="14" font-weight="600">Bounded Memory</text>
+    <text x="824" y="99" fill="#9a948c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Embeddings · decay · graph</text>
+
+    <!-- Layer 2 Nodes -->
+    <!-- Node 4 -->
+    <rect x="148" y="152" width="202" height="60" rx="12" fill="#121216" stroke-width="1.4" class="box4"/>
+    <text x="166" y="177" fill="#f2efea" font-size="14" font-weight="600">Isolated Sandbox</text>
+    <text x="166" y="197" fill="#9a948c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Bubblewrap · pytest · mypy</text>
+
+    <!-- Node 5 -->
+    <rect x="448" y="152" width="260" height="60" rx="12" fill="#121216" stroke-width="1.4" class="box5"/>
+    <text x="466" y="177" fill="#f2efea" font-size="14" font-weight="600">Deterministic Gates</text>
+    <text x="466" y="197" fill="#9a948c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Rust CPG · veto · injection</text>
+
+    <!-- Node 6 -->
+    <rect x="806" y="152" width="260" height="60" rx="12" fill="#171310" stroke-width="1.5" class="box6"/>
+    <text x="824" y="177" fill="#e7b58a" font-size="14" font-weight="600">SHA-256 Audit Seal</text>
+    <text x="824" y="197" fill="#b5b0a8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Hash-chained evidence log</text>
+  </g>
+</svg>
